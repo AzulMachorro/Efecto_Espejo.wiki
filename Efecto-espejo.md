@@ -1,0 +1,2 @@
+Welcome to the Efecto_Espejo wiki!
+en esta actividad, podemos observar el uso de distintas funciones que nos dan como resultado el poder aplicarle simultaneamente a 20 imagenes un efecto espejo así como también  ponerlas en escalas de grises.
