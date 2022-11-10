@@ -34,8 +34,6 @@ Implementar funciones en lenguaje c para poder generar una parallelizacion en la
 
 ![image](https://user-images.githubusercontent.com/72824518/201138063-e0c415c2-f70a-40de-aa4c-f988a0d5a4ab.png)
 
-![image](https://user-images.githubusercontent.com/72824518/201138415-39f80d4d-97b2-4542-8867-695eb5915ac5.png)
-
 ![image](https://user-images.githubusercontent.com/72824518/201138517-68797ebe-cfe7-4768-bf8e-5545e017d6f9.png)
 
 ![image](https://user-images.githubusercontent.com/72824518/201138916-e33ee3e0-4ac5-49c8-8473-9e6819677240.png)
