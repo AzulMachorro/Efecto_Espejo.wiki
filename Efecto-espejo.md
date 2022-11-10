@@ -10,3 +10,11 @@ Implementar funciones en lenguaje c para poder generar una parallelizacion en la
 # RESULTADOS
 ![image](https://user-images.githubusercontent.com/72824518/201010201-18858a08-70e7-4a9c-a5cb-fe5a83aa45df.png)
 
+![image](https://user-images.githubusercontent.com/72824518/201011186-8ebb2ea7-a22f-415a-b7dc-16b4e9559e8f.png)
+
+![image](https://user-images.githubusercontent.com/72824518/201011427-4c36f26e-e335-433c-a3b1-ae4584ba0424.png)
+
+![image](https://user-images.githubusercontent.com/72824518/201011911-ffecf3de-d628-46d3-8dfd-3c9fb6f7dd26.png)
+
+
+
